@@ -3,8 +3,8 @@ SandFall is a fun multi-player mini game in which players are placed into a pre-
 
 ##Plugin Information
 * Arena and Sign Setup Guide
-* Commands
-* Permissions
+* [Commands] (https://github.com/austinpilz/SandFall/wiki/Commands)
+* [Permissions] (https://github.com/austinpilz/SandFall/wiki/Permissions)
 * Dependencies
 
 ##Plugin Links
