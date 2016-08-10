@@ -5,7 +5,7 @@ SandFall is a fun multi-player mini game in which players are placed into a pre-
 * Arena and Sign Setup Guide
 * [Commands] (https://github.com/austinpilz/SandFall/wiki/Commands)
 * [Permissions] (https://github.com/austinpilz/SandFall/wiki/Permissions)
-* Dependencies
+* [Dependencies] (https://github.com/austinpilz/SandFall/wiki/Dependencies)
 
 ##Plugin Links
 * [SandFall Spigot Page] (http://sandfall.austinpilz.com)
