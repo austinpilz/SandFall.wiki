@@ -8,11 +8,11 @@ SandFall is a fun multi-player mini game in which players are placed into a pre-
 * [Dependencies](https://github.com/austinpilz/SandFall/wiki/Dependencies)
 
 ## Plugin Links
-* [SandFall Spigot Page](http://sandfall.austinpilz.com)
+* [SandFall Spigot Page](https://www.spigotmc.org/resources/sandfall.14867/)
 * Arena Schematic (Coming Soon!)
 
 ## Issues / Support
 If you encounter an issue with SandFall that isn't answered by any of the setup guides, please open an issue on GitHub and I'll see what I can do. 
 
 ## Future Development
-If you have any feature ideas, please post them on the [SandFall Spigot] (http://sandfall.austinpilz.com) discussion page.
+If you have any feature ideas, please post them on the [SandFall Spigot](https://www.spigotmc.org/resources/sandfall.14867/) discussion page.
