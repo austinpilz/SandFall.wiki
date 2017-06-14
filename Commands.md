@@ -1,7 +1,7 @@
-#SandFall Commands
+# SandFall Commands
 `/sfa` can be used in place of `/sandfalladmin` and `/sf` can be used in place of `/sandfall`
 
-##Admin Commands
+## Admin Commands
 * `/sfa` - Plugin information
 * `/sfa setup [arena]` - Begin arena setup process for supplied arena
 * `/sfa delete [arena]` - Deletes supplied arena
@@ -15,7 +15,7 @@
 * `/sandfalladmin update` - Shows SandFall update info
 * `/sandfalladmin help` - Shows all admin commands
 
-##User Commands
+## User Commands
 * `/sf` - SandFall Info
 * `/sf play [arena]` - Join game in provided arena. (Replace [arena] with desired arena)
 * `/sf quit` - Quit playing SandFall
