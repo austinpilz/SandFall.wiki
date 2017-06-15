@@ -4,6 +4,7 @@
 ## Admin Commands
 * `/sfa` - Plugin information
 * `/sfa setup [arena]` - Begin arena setup process for supplied arena
+* `/sfa here` - Select block in cross hairs as arena creation selection
 * `/sfa delete [arena]` - Deletes supplied arena
 * `/sfa arenas` - Prints a list of all SandFall arenas
 * `/sfa arena [arena]` - Shows information about supplied arena
