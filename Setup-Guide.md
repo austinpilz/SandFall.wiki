@@ -1,5 +1,5 @@
-#Arena Setup
-A YouTube tutorial of the SandFall arena setup is available [here[ (https://www.youtube.com/watch?v=0niDDXinjvo)
+# Arena Setup
+A YouTube tutorial of the SandFall arena setup is available [here](https://www.youtube.com/watch?v=0niDDXinjvo)
 
 ## About the Arena
 ### Walls
