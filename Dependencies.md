@@ -1,4 +1,3 @@
-# SandFall Dependencies
 SandFall requires no additional plugins to function. 
 
 ## Previous Versions
